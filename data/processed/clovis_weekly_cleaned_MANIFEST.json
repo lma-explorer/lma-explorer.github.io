@@ -390,6 +390,21 @@
       "ratio_hi": 1.6667,
       "min_abs_dev": 50.0,
       "written_at_utc": "2026-11-27T01:33:42+00:00"
+    },
+    {
+      "vintage": "2026-12-04",
+      "file": "data/processed/clovis_weekly_cleaned_2026-12-04.parquet",
+      "spike_log": "data/processed/clovis_spike_log_2026-12-04.csv",
+      "sha256": "cb2831545d0913fb9f0eea38c1f81b5cb742aba59980fed0a9bbbbc56f48d0fe",
+      "rows": 4339,
+      "spikes_replaced": 0,
+      "deflation_basis": "2025-12",
+      "cpi_base": 324.054,
+      "rolling_window_weeks": 13,
+      "ratio_lo": 0.6,
+      "ratio_hi": 1.6667,
+      "min_abs_dev": 50.0,
+      "written_at_utc": "2026-12-04T09:32:12+00:00"
     }
   ]
 }
