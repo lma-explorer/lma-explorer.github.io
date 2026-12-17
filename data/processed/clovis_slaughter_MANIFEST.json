@@ -189,6 +189,13 @@
       "sha256": "2ec7286d785fbd8218341c3647614c67355720a910a42fe9f57078be4a16ca55",
       "rows": 3524,
       "written_at_utc": "2026-12-11T08:58:54+00:00"
+    },
+    {
+      "vintage": "2026-12-17",
+      "file": "data/processed/clovis_slaughter_2026-12-17.parquet",
+      "sha256": "7d8f7a33ed72ffff366b795f27a8e322089348d4a8ddb0381fb7056ca863f7b4",
+      "rows": 3530,
+      "written_at_utc": "2026-12-17T21:52:55+00:00"
     }
   ]
 }

@@ -210,6 +210,13 @@
       "sha256": "ec3068932f05ba23539892f332a2c211dd90f78fdf58b042a4a4013363c303de",
       "rows": 29563,
       "written_at_utc": "2026-12-11T08:58:54+00:00"
+    },
+    {
+      "vintage": "2026-12-17",
+      "file": "data/processed/clovis_weekly_2026-12-17.parquet",
+      "sha256": "33e2024155acf786bd8b6950606f3a77241a561b92c5fc1077775c56031c2695",
+      "rows": 29612,
+      "written_at_utc": "2026-12-17T21:52:55+00:00"
     }
   ]
 }
